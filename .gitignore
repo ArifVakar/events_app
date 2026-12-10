@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# secrets - never commit real environment files
+.env
+.env.local
+
+# build output
+dist/
+
+# user uploads (keep the folder, ignore the files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# misc
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
